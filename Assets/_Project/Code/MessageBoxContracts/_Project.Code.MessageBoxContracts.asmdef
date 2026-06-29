@@ -1,0 +1,6 @@
+{
+  "name": "_Project.Code.MessageBoxContracts",
+  "references": [
+    "UniTask"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "_Project.Code.DataProviders",
+  "references": [
+    "UniTask",
+    "_Project.Code.ApplicationContracts",
+    "_Project.Code.BusinessLogic"
+  ],
+  "precompiledReferences": [
+    "Newtonsoft.Json.dll"
+  ]
+}

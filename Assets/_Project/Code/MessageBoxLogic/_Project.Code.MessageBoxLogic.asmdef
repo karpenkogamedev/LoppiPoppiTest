@@ -1,0 +1,9 @@
+{
+  "name": "_Project.Code.MessageBoxLogic",
+  "references": [
+    "_Project.Code.MessageBoxContracts",
+    "UnityEngine.UI",
+    "Unity.TextMeshPro",
+    "UniTask"
+  ]
+}

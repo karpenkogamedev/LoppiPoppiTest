@@ -1,0 +1,13 @@
+{
+  "name": "_Project.Code.Infrastructure",
+  "references": [
+    "_Project.Code.ApplicationContracts",
+    "_Project.Code.ApplicationLogic",
+    "_Project.Code.BusinessLogic",
+    "_Project.Code.DataProviders",
+    "_Project.Code.MessageBoxContracts",
+    "_Project.Code.MessageBoxLogic",
+    "UniTask",
+    "Zenject"
+  ]
+}

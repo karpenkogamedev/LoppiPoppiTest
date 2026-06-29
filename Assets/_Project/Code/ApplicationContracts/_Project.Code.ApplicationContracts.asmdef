@@ -1,0 +1,6 @@
+{
+  "name": "_Project.Code.ApplicationContracts",
+  "references": [
+    "UniTask"
+  ]
+}

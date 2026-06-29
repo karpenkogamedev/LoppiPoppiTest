@@ -1,0 +1,9 @@
+{
+  "name": "_Project.Code.ApplicationLogic",
+  "references": [
+    "_Project.Code.BusinessLogic",
+    "_Project.Code.ApplicationContracts",
+    "_Project.Code.MessageBoxContracts",
+    "UniTask"
+  ]
+}

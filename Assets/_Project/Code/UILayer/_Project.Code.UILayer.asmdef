@@ -1,0 +1,11 @@
+{
+  "name": "_Project.Code.UILayer",
+  "references": [
+    "_Project.Code.ApplicationLogic",
+    "_Project.Code.BusinessLogic",
+    "UnityEngine.UI",
+    "Unity.TextMeshPro",
+    "UniTask",
+    "Zenject"
+  ]
+}
